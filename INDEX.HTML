@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROJECT</title>
+</head>
+<style>
+    .main{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+    #parent{
+        background-color: rgb(167, 198, 224);
+        height: 500px;
+        width: 50%;
+        align-items: center;
+        text-align: center;
+        justify-content: center;
+        padding:20px
+    }
+    #name,#age,#marks,#std{
+        padding: 10px;
+        margin-top: 10px;
+    }
+    input{
+        padding: 10px;
+        font-size: medium;
+        text-align: center;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    #submit{
+        padding-top: 10px;
+        color: rgb(190, 42, 104);
+        border-radius: 20px;
+        margin-top: 20px;
+    }
+    #heading{
+        font-size: larger;
+        font-family:cursive;
+        font-weight: bolder;
+    }
+</style>
+<body>
+   <div class="main"> <div id="parent">
+        <div id="sub_parent">
+       <p id="heading">ADD STUDENT</p> 
+       <div><form action="INSERT.PHP" method="post">
+        <div id="name" ><input type="text" placeholder="Enter your name" id="name_1" required name="name"></div>
+        <div id="age"><input type="text"  placeholder="Enter your age" id="age_1" required name="age"></div>
+        <div id="marks"> <input type="text" placeholder=" Enter your marks" id="marks_1" required name="mark"></div>
+        <div id="std"> <input type="text"  placeholder="Enter your grade" id="std_1" required name="grade"></div>
+        <input type="submit" value="Save Student" id="submit">
+       </form></div></div>
+    </div></div>
+    <a href="VIEW.PHP">View Students</a>
+</body>
+</html>
